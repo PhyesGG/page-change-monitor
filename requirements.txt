@@ -1,0 +1,2 @@
+# No third-party dependencies: the script only uses Python 3.11's
+# standard library (urllib, hashlib, json, logging).
